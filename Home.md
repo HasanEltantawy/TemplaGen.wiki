@@ -4,6 +4,8 @@
 
 # TemplaGen
 
+![Badge](https://img.shields.io/github/v/release/HasanEltantawy/TemplaGen)
+
 Configure once create everywhere.
 
 <div align="left">
